@@ -6,6 +6,8 @@
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 
+<p align="center"><img src="docs/demo.svg" alt="modelbom scanning an example project and reporting findings and attack paths" width="860"></p>
+
 Status: alpha (v0.1.0). Rule IDs and the JSON schema may still change before 1.0.
 
 ---
