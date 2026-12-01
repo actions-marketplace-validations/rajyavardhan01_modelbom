@@ -1,6 +1,6 @@
-torch>=2.1
+torch>=2.15
 transformers
-datasets~=2.19
+datasets~=5.2
 langchain-community
 faiss-cpu==1.8.0
 numpy==1.26.4
