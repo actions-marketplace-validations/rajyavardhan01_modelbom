@@ -3,6 +3,7 @@
 **Find unsafe model loading, poisoned artifacts and unpinned AI dependencies, and emit a CycloneDX AI-BOM. Zero dependencies; never loads what it scans.**
 
 [![CI](https://github.com/rajyavardhan01/modelbom/actions/workflows/ci.yml/badge.svg)](https://github.com/rajyavardhan01/modelbom/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/modelbom.svg)](https://pypi.org/project/modelbom/)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 
@@ -36,7 +37,7 @@ test asserts that its own source never calls a deserializer.
 ## Quickstart
 
 ```bash
-pip install git+https://github.com/rajyavardhan01/modelbom
+pip install modelbom
 modelbom scan path/to/your/project
 ```
 
