@@ -6,6 +6,15 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-01
+
+### Changed
+
+- README uses absolute links, so the demo, badges and links also work on PyPI.
+- Release workflow: re-running a release updates it instead of failing.
+- OpenSSF Scorecard workflow uses `scorecard-action` v2.6.0.
+- `examples/safe-app` pins current releases with no known advisories.
+
 ## [0.1.0] - 2026-11-30
 
 ### Added
@@ -25,5 +34,6 @@ All notable changes to this project are documented here. The format follows
 - Inline (`# modelbom: ignore[...]`) and `.modelbomignore` suppressions, including rule-scoped globs.
 - Composite GitHub Action and pre-commit hook.
 
-[Unreleased]: https://github.com/rajyavardhan01/modelbom/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/rajyavardhan01/modelbom/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/rajyavardhan01/modelbom/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/rajyavardhan01/modelbom/releases/tag/v0.1.0

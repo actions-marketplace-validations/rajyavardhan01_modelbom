@@ -4,12 +4,12 @@
 
 [![CI](https://github.com/rajyavardhan01/modelbom/actions/workflows/ci.yml/badge.svg)](https://github.com/rajyavardhan01/modelbom/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/modelbom.svg)](https://pypi.org/project/modelbom/)
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/rajyavardhan01/modelbom/blob/main/LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 
-<p align="center"><img src="docs/demo.svg" alt="modelbom scanning an example project and reporting findings and attack paths" width="860"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/rajyavardhan01/modelbom/main/docs/demo.svg" alt="modelbom scanning an example project and reporting findings and attack paths" width="860"></p>
 
-Status: alpha (v0.1.0). Rule IDs and the JSON schema may still change before 1.0.
+Status: alpha (v0.1.1). Rule IDs and the JSON schema may still change before 1.0.
 
 ---
 
@@ -109,7 +109,7 @@ Inventory records (`MB206`) never affect the exit code.
 
 22 rules in three families: code (`MB1xx`), artifacts (`MB2xx`) and dependencies (`MB3xx`).
 Each carries OWASP Top 10 for LLM Applications 2025, OWASP Top 10 for Agentic Applications
-2026, MITRE ATLAS and CWE references. See [docs/rules.md](docs/rules.md) or run
+2026, MITRE ATLAS and CWE references. See [docs/rules.md](https://github.com/rajyavardhan01/modelbom/blob/main/docs/rules.md) or run
 `modelbom rules`.
 
 ### Suppressing findings
@@ -155,7 +155,7 @@ jobs:
       security-events: write
     steps:
       - uses: actions/checkout@v4
-      - uses: rajyavardhan01/modelbom@v0.1.0
+      - uses: rajyavardhan01/modelbom@v0.1.1
         with:
           path: .
           fail-on: high
@@ -180,7 +180,7 @@ exploit-pathway analysis described in:
 > Pathways in AI-Integrated Systems," *Journal of Computational Analysis and Applications*,
 > vol. 34, no. 12, pp. 46–56, 2025. doi:10.48047/jocaaa.2025.34.12.06
 
-[docs/methodology.md](docs/methodology.md) maps each feature to the paper's sections and
+[docs/methodology.md](https://github.com/rajyavardhan01/modelbom/blob/main/docs/methodology.md) maps each feature to the paper's sections and
 tables, and lists what is not implemented yet.
 
 ### Related tools
@@ -221,13 +221,13 @@ libraries.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Security issues: see [SECURITY.md](SECURITY.md).
+See [CONTRIBUTING.md](https://github.com/rajyavardhan01/modelbom/blob/main/CONTRIBUTING.md). Security issues: see [SECURITY.md](https://github.com/rajyavardhan01/modelbom/blob/main/SECURITY.md).
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Apache License 2.0. See [LICENSE](https://github.com/rajyavardhan01/modelbom/blob/main/LICENSE) and [NOTICE](https://github.com/rajyavardhan01/modelbom/blob/main/NOTICE).
 
 ## Citation
 
-If you use modelbom in research, please cite the software (see [CITATION.cff](CITATION.cff))
+If you use modelbom in research, please cite the software (see [CITATION.cff](https://github.com/rajyavardhan01/modelbom/blob/main/CITATION.cff))
 and the paper above.

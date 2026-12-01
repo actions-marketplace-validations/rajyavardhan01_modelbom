@@ -12,7 +12,7 @@ body:
     attributes:
       label: modelbom version
       description: Output of `modelbom --version`
-      placeholder: "modelbom 0.1.0"
+      placeholder: "modelbom 0.1.1"
     validations:
       required: true
   - type: input
