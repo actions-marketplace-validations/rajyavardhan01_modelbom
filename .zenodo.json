@@ -1,0 +1,37 @@
+{
+  "title": "modelbom: AI supply-chain scanner and CycloneDX AI-BOM generator",
+  "description": "A dependency-free scanner that finds unsafe model loading, malicious or risky model artifacts and unpinned AI dependencies, derives attack paths from pre- and postconditions, and emits SARIF and a CycloneDX 1.6 AI bill of materials. It is a public reference implementation of the automated vulnerability discovery and exploit-pathway methodology described in the author's article on securing the intelligent software supply chain.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Handa, Rajyavardhan",
+      "orcid": "0000-0002-5247-7880"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "AI security",
+    "software supply chain",
+    "SBOM",
+    "CycloneDX",
+    "MLSecOps",
+    "SARIF"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48047/jocaaa.2025.34.12.06",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://pypi.org/project/modelbom/",
+      "relation": "isIdenticalTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "references": [
+    "R. Handa, \"Securing the Intelligent Software Supply Chain: Vulnerability Detection and Exploit Pathways in AI-Integrated Systems,\" Journal of Computational Analysis and Applications, 34(12), 46-56, 2025. doi:10.48047/jocaaa.2025.34.12.06"
+  ]
+}
