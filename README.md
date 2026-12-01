@@ -10,7 +10,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/rajyavardhan01/modelbom/main/docs/demo.svg" alt="modelbom scanning an example project and reporting findings and attack paths" width="860"></p>
 
-Status: alpha (v0.1.1). Rule IDs and the JSON schema may still change before 1.0.
+Status: alpha (v0.1.2). Rule IDs and the JSON schema may still change before 1.0.
 
 ---
 
@@ -156,7 +156,7 @@ jobs:
       security-events: write
     steps:
       - uses: actions/checkout@v4
-      - uses: rajyavardhan01/modelbom@v0.1.1
+      - uses: rajyavardhan01/modelbom@v0.1.2
         with:
           path: .
           fail-on: high
