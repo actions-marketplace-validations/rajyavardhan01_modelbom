@@ -5,4 +5,4 @@ langchain-community
 faiss-cpu==1.8.0
 numpy==1.26.4
 pyyaml
-requests==2.32.3
+requests==2.34.2
