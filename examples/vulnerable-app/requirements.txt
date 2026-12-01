@@ -1,0 +1,8 @@
+torch>=2.1
+transformers
+datasets~=2.19
+langchain-community
+faiss-cpu==1.8.0
+numpy==1.26.4
+pyyaml
+requests==2.32.3

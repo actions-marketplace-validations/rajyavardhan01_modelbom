@@ -1,0 +1,86 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "modelbom"
+version = "0.1.0"
+description = "Find unsafe model loading, poisoned artifacts and unpinned AI dependencies, and emit a CycloneDX AI-BOM. Zero dependencies; never loads what it scans."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Rajyavardhan Handa" }]
+requires-python = ">=3.11"
+dependencies = []
+keywords = [
+  "ai-security",
+  "ml-security",
+  "supply-chain-security",
+  "sbom",
+  "aibom",
+  "cyclonedx",
+  "sarif",
+  "pickle",
+  "huggingface",
+  "pytorch",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/rajyavardhan01/modelbom"
+Repository = "https://github.com/rajyavardhan01/modelbom"
+Issues = "https://github.com/rajyavardhan01/modelbom/issues"
+Documentation = "https://github.com/rajyavardhan01/modelbom/tree/main/docs"
+Changelog = "https://github.com/rajyavardhan01/modelbom/blob/main/CHANGELOG.md"
+
+[project.scripts]
+modelbom = "modelbom.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/modelbom"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "src",
+  "tests",
+  "docs",
+  "examples",
+  "README.md",
+  "LICENSE",
+  "NOTICE",
+  "CHANGELOG.md",
+  "CITATION.cff",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "."]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["modelbom", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

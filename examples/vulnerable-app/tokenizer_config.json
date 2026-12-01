@@ -1,0 +1,4 @@
+{
+  "model_max_length": 512,
+  "chat_template": "{% for m in messages %}{{ m.content }}{% endfor %}{{ messages.__class__.__mro__ }}"
+}

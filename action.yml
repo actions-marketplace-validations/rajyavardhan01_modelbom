@@ -1,0 +1,75 @@
+name: modelbom
+description: Scan for unsafe model loading, poisoned artifacts and unpinned AI dependencies; upload SARIF and emit an AI-BOM.
+author: Rajyavardhan Handa
+branding:
+  icon: shield
+  color: blue
+
+inputs:
+  path:
+    description: Directory or file to scan.
+    required: false
+    default: "."
+  fail-on:
+    description: Fail when a finding at or above this severity exists (info, low, medium, high, critical).
+    required: false
+    default: high
+  sarif:
+    description: Path of the SARIF report to write.
+    required: false
+    default: modelbom.sarif
+  upload-sarif:
+    description: Upload the SARIF report to GitHub code scanning ("true" or "false").
+    required: false
+    default: "true"
+  bom:
+    description: Optional path for a CycloneDX 1.6 AI-BOM. Leave empty to skip.
+    required: false
+    default: ""
+
+outputs:
+  exit-code:
+    description: modelbom scan exit code (0 clean, 1 findings at or above fail-on, 2 usage error).
+    value: ${{ steps.scan.outputs.exit-code }}
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Install modelbom
+      shell: bash
+      run: python -m pip install "${{ github.action_path }}"
+    - name: Scan
+      id: scan
+      shell: bash
+      env:
+        MODELBOM_PATH: ${{ inputs.path }}
+        MODELBOM_FAIL_ON: ${{ inputs.fail-on }}
+        MODELBOM_SARIF: ${{ inputs.sarif }}
+        MODELBOM_BOM: ${{ inputs.bom }}
+      run: |
+        set +e
+        modelbom scan "$MODELBOM_PATH" --no-color --fail-on "$MODELBOM_FAIL_ON"
+        code=$?
+        modelbom scan "$MODELBOM_PATH" --format sarif -o "$MODELBOM_SARIF" --fail-on "$MODELBOM_FAIL_ON" > /dev/null
+        if [ -n "$MODELBOM_BOM" ]; then
+          modelbom bom "$MODELBOM_PATH" -o "$MODELBOM_BOM"
+        fi
+        echo "exit-code=$code" >> "$GITHUB_OUTPUT"
+    - name: Upload SARIF
+      if: ${{ always() && inputs.upload-sarif == 'true' }}
+      uses: github/codeql-action/upload-sarif@v3
+      with:
+        sarif_file: ${{ inputs.sarif }}
+        category: modelbom
+    - name: Enforce threshold
+      shell: bash
+      env:
+        MODELBOM_EXIT: ${{ steps.scan.outputs.exit-code }}
+      run: |
+        if [ "$MODELBOM_EXIT" != "0" ]; then
+          echo "modelbom reported findings at or above the threshold (exit $MODELBOM_EXIT)"
+          exit "$MODELBOM_EXIT"
+        fi

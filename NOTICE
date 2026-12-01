@@ -1,0 +1,14 @@
+modelbom
+Copyright 2026 Rajyavardhan Handa
+
+This product includes software developed by Rajyavardhan Handa
+(https://github.com/rajyavardhan01).
+
+Third-party references:
+- MITRE ATLAS technique identifiers (https://atlas.mitre.org/; data licensed under
+  Apache-2.0, (c) The MITRE Corporation) are referenced by ID only.
+- OWASP Top 10 for LLM Applications 2025 and OWASP Top 10 for Agentic Applications 2026
+  (https://genai.owasp.org/; CC BY-SA 4.0) are referenced by ID and title only.
+- CWE identifiers (https://cwe.mitre.org/) are referenced by ID only.
+- CycloneDX (https://cyclonedx.org/) and SARIF (OASIS) are open specifications implemented
+  as output formats; no specification text is included.
