@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- GitHub Action: inputs reach the shell only through environment variables.
+- CI installs its tools from hash-pinned requirement files; GitHub Actions are pinned by commit; CodeQL scanning added.
+
 ## [0.1.1] - 2026-12-01
 
 ### Changed
