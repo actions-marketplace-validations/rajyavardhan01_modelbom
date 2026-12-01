@@ -83,7 +83,7 @@ ATTACK PATHS
 Summary: 8 high · 6 medium · 4 low · 5 attack paths  (1 suppressed)
 ```
 
-`examples/safe-app` performs the same tasks safely and scans clean offline (exit code 0). With `--online` it reports the advisories published against its pinned versions.
+`examples/safe-app` performs the same tasks safely and scans clean (exit code 0). It pins releases that had no known advisories when it was last updated; with `--online`, modelbom reports any advisories published since then.
 
 ## Usage
 
