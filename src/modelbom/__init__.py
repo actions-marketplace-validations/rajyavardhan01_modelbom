@@ -4,6 +4,6 @@ modelbom statically inspects source code, model artifacts and dependency manifes
 imports, unpickles or otherwise loads the artifacts it scans.
 """
 
-__version__ = "0.1.3"
+__version__ = "0.1.4"
 
 __all__ = ["__version__"]
