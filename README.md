@@ -5,6 +5,7 @@
 [![CI](https://github.com/rajyavardhan01/modelbom/actions/workflows/ci.yml/badge.svg)](https://github.com/rajyavardhan01/modelbom/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/modelbom.svg)](https://pypi.org/project/modelbom/)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/rajyavardhan01/modelbom/badge)](https://scorecard.dev/viewer/?uri=github.com/rajyavardhan01/modelbom)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17387/badge)](https://www.bestpractices.dev/projects/17387)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/rajyavardhan01/modelbom/blob/main/LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 
