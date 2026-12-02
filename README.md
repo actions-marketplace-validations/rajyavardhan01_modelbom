@@ -8,6 +8,7 @@
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17387/badge)](https://www.bestpractices.dev/projects/17387)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/rajyavardhan01/modelbom/blob/main/LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24743363.svg)](https://doi.org/10.5281/zenodo.24743363)
 
 <p align="center"><img src="https://raw.githubusercontent.com/rajyavardhan01/modelbom/main/docs/demo.svg" alt="modelbom scanning an example project and reporting findings and attack paths" width="860"></p>
 
@@ -230,6 +231,9 @@ See [CONTRIBUTING.md](https://github.com/rajyavardhan01/modelbom/blob/main/CONTR
 Apache License 2.0. See [LICENSE](https://github.com/rajyavardhan01/modelbom/blob/main/LICENSE) and [NOTICE](https://github.com/rajyavardhan01/modelbom/blob/main/NOTICE).
 
 ## Citation
+
+
+Software DOI (all versions): [10.5281/zenodo.24743363](https://doi.org/10.5281/zenodo.24743363), archived on Zenodo and linked to the article(s) below. GitHub's **Cite this repository** button uses [CITATION.cff](https://github.com/rajyavardhan01/modelbom/blob/main/CITATION.cff).
 
 If you use modelbom in research, please cite the software (see [CITATION.cff](https://github.com/rajyavardhan01/modelbom/blob/main/CITATION.cff))
 and the paper above.
